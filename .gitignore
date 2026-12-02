@@ -1,19 +1,25 @@
+# Entorno y caches
 .venv/
 __pycache__/
 *.pyc
+
+# Salidas de entrenamiento y modelos intermedios (no se versionan)
 runs/
-# Nunca subir ROMs ni archivos del juego
 *.nes
 *.zip.bak
-# Checkpoints completos (pesados): solo se suben los finales elegidos a mano
-models/**/ckpt_*.zip
+models/**/ckpt*.zip
 models/speedtest*/
-results/videos/
 models/pilot*/
 models/smoke*/
-
 models/cfg*/best*
 models/cfg*/final.zip
+models/**/*.pt
 
-models/**/policy_*.pt
+# Videos y grabaciones con fotogramas del juego
+results/videos/
 fixture/
+*.mp4
+*.avi
+
+# Notas locales
+Instrucciones y chat*
