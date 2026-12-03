@@ -3,7 +3,7 @@
 Proyecto Final 3 de Inteligencia Artificial. Un agente entrenado con **PPO** (Stable-Baselines3) que juega el Mundo 1-1 viendo solo píxeles. El agente final se ejecuta **sin SB3, Gymnasium ni NES-Py**: solo con PyTorch, NumPy y OpenCV.
 
 - **Estudiante:** Jonathan Alberto Salinas Sanchez (usuario de GitHub: Kenauh), trabajo individual.
-- **Estado:** trabajo experimental terminado. El docente confirmó que no habrá anexo técnico: los parámetros definidos (8000 fotogramas por intento, un intento igual a una vida, observación RGB de 240×256×3, salto de 4 fotogramas y 7 acciones) quedan como oficiales, y basta con que el agente corra de forma autónoma en la laptop del estudiante.
+
 - **Dónde está el agente ejecutable:** carpeta [`agent/`](agent/) (autocontenida, con su propio [README](agent/README.md)).
 
 ## Resultados principales
@@ -173,11 +173,6 @@ python evaluation/markov_zones.py results/cfg2_reward_scale_5M/episodes.csv --si
 ## Notebook
 
 `notebooks/notebook_mario_AI.ipynb` documenta las nueve partes pedidas (representación, estrategia, configuración inicial, entrenamiento, segunda configuración, resultados, comparación, análisis de errores y selección del agente final). Lee los CSV de `results/`, no vuelve a entrenar, y funciona en local y en Colab. Las celdas que necesitan el emulador (entrenamiento corto y jugar un episodio) están protegidas con una bandera y mensajes de ayuda.
-
-## Documentos de apoyo
-
-- `docs/reporte/`: guía para escribir el reporte técnico (qué pide el profesor, qué responder, datos reales y preguntas).
-- `docs/demo/`: guion de la demostración en vivo.
 
 ## Recursos utilizados
 
